@@ -1,0 +1,6 @@
+{
+  "name": "Ruyk AI - Live Vision Assistant",
+  "description": "Enterprise-grade live vision assistant powered by Gemini Flash, with real-time camera viewfinder, voice greeting, drawing canvas overlays, speech and text options.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
